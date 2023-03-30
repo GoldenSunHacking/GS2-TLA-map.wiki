@@ -93,7 +93,7 @@ In either case, a unit's RAM data is arranged the same way, with its contents as
 | <sub>Damage Reduction Value | 0x12B | <sub>Has four valid values:<br />`2``1` = 50% Reduction (Defend)<br />`2` = 70% Reduction (Total Defense)<br />`3` = 90% Reduction (Flash)<br />`4` = 100% Block (Haze) |
 | <sub>Summon Boosts<br />Venus<br />Mercury<br />Mars<br />Jupiter  | <sub>Elements</sub><br />0x12C<br />0x12D<br />0x12E<br />0x12F | <sub>Each byte holds the unit's current Summon-induced ePower boost.|
 | <sub>Equipment Curse | 0x130 | <sub>Has two bit flags:<br />`0x01` = Hindered (causes missed turns, nulled by Cleric's Ring)<br />`0x02` = Equipped (not nulled) |
-| <sub>Poison Value | 0x131 | <sub>Has two tiers:<br />`1` = Poison<br />`2` = Deadly Poison<br />All values cause `{# x 10}%` HP damage in battle, but out of battle only values 1 and 2 do anything and the formulas are slightly different. |
+| <sub>Poison Value | 0x131 | <sub>Has two tiers:<br />`1` = Poison<br />`2` = Deadly Poison<br />Formula causes `{duration x 10}%` HP damage in battle, but out of battle only values 1 and 2 do anything and the formulas are slightly different. |
 | <sub>Attack Modifier | 0x132 | <sub>First byte is strength (signed), second is duration. |
 | <sub>Defence Modifier | 0x134 | <sub>First byte is strength (signed), second is duration. |
 | <sub>Resistance Modifier | 0x136 | <sub>First byte is strength (signed), second is duration. |
@@ -103,7 +103,7 @@ In either case, a unit's RAM data is arranged the same way, with its contents as
 | <sub>Stun Duration | 0x13B | <sub>Blocks actions until treated. |
 | <sub>Sleep Duration | 0x13C | <sub>Blocks actions until treated. Has a 1/4 chance to end early when getting attacked. |
 | <sub>Psy-Seal Duration | 0x13D | <sub>Prevents Psynergy from being used. For PCs, every ability in the window is blocked; for Enemies, only abilities with PP costs and Psy Drain are blocked. |
-| <sub>Regenerate | 0x13E | <sub>Formula for restoring HP is `{(Duration + 1) x 10}%`. |
+| <sub>Regenerate Duration | 0x13E | <sub>Formula for restoring HP is `{(Duration + 1) x 10}%`. |
 | <sub>Reflect Duration | 0x13F | <sub>Unused Status Effect. Todo: Page documenting it. |
 | <sub>Haunt Presence | 0x140 | <sub>1/4 chance to deal 1/4 of damage dealt/healed/etc. back at unit. |
 | <sub>Doom Duration | 0x141 | <sub>The unit dies when this runs out. |
