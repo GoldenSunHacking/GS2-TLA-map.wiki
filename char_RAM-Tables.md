@@ -34,7 +34,7 @@ There are 8 PCs and their entries begin at #02000520, while there can be up to 6
 In either case, a unit's RAM data is arranged the same way, with its contents as follows:
 
 | Address | Relative Offset | Description |
-| :--- | :---: | :--- |
+| :--- | :--- | :--- |
 | Name  | 0x000 | The unit's name. PCs have an imposed limit of 5 chars, while enemies use the full length. |
 | Level | 0x00F | The character's level. Caps a 99 in-game. |
 | Base Max HP | 0x010 | The unit's Base HP stat. Boosted by the Power Bread item directly, and scaled by classes/etc. |
