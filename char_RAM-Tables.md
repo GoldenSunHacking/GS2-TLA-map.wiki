@@ -48,7 +48,6 @@ In either case, a unit's RAM data is arranged the same way, with its contents as
 | Base Turns | 0x01F | The unit's Base Turn count. |
 | Base HP Recovery | 0x020 | The unit's Base HP Recovery value. |
 | Base PP Recovery | 0x021 | The unit's Base PP Recovery value. |
-| Test |
 | [unused] | 0x022 | Two unused bytes. |
 | Base Venus ePower | 0x024 | Base Venus Elemental Power. Fluctuates with Djinn use, but not directly boosted by summon use. |
 | Base Venus eResist | 0x026 | Base Venus Elemental Resistance. Fluctuates with Djinn use, but not directly altered by buffs/debuffs. |
