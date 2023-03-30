@@ -110,7 +110,7 @@ In either case, a unit's RAM data is arranged the same way, with its contents as
 | <sub>Crit+ Gear Modifier | 0x142 | <sub>A combined total from equipped gear. Boosts unleash rate at a rate of 1:1, and crit rate at 2:1. |
 | <sub>Counterattack "Duration" | 0x143 | <sub>Reflux for PCs, Attack for Enemies/Poseidon; duration is set to 0 at the end of the round. |
 | <sub>Kite Duration | 0x144 | <sub>Gives PCs/units an extra action for every round it is active. |
-| <sub>Lost Turn "Duration" | 0x145 | <sub>Blocks the unit's next turn. Like Stun/Sleep, but wears off after an action is done. |
+| <sub>Lost Turn "Duration" | 0x145 | <sub>Blocks the unit's next turn. Like Stun/Sleep, but is set to 0 after turn is executed or at the end of the round (whichever happens first). |
 | <sub>Agility Modifier | 0x146 | <sub>First byte is strength (signed), second is duration. |
 | <sub>Challenged | 0x148 | <sub>PCs can't Flee on infliction (separate from flag), while Enemies "can't run" when flagged. An oversight in the AI doesn't block all Enemy Flee attempts. |
 | <sub>[unused] | 0x149 | <sub>One unused byte. |
